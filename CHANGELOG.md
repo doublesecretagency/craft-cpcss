@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 3.0.1 - 2026-12-02
 
 ### Fixed
 - Fixed a bug where a missing or unreachable CSS file could stall every control panel page.
