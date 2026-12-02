@@ -1,4 +1,4 @@
-<img align="left" src="https://raw.githubusercontent.com/doublesecretagency/craft-cpcss/v2/src/icon.svg" alt="Plugin icon">
+<img width="66" align="left" src="https://raw.githubusercontent.com/doublesecretagency/craft-cpcss/v2/src/icon.svg" alt="Plugin icon">
 
 # Control Panel CSS plugin for Craft CMS
 
